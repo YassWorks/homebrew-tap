@@ -1,25 +1,25 @@
 class Kubelint < Formula
   desc "A fast, friendly linter for Kubernetes manifests."
   homepage "https://github.com/YassWorks/kubelint"
-  version "0.39.0"
+  version "0.40.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YassWorks/kubelint/releases/download/v0.39.0/kubelint-aarch64-apple-darwin.tar.gz"
-      sha256 "c0461f1490f21704ebfe743e9052bb17225d369ffa6dc5fc1e8b56f8df56d859"
+      url "https://github.com/YassWorks/kubelint/releases/download/v0.40.0/kubelint-aarch64-apple-darwin.tar.gz"
+      sha256 "160503aa8e7d9ce40b9951775475382d39bd222a704522607b3e6cbb90476195"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YassWorks/kubelint/releases/download/v0.39.0/kubelint-x86_64-apple-darwin.tar.gz"
-      sha256 "e559e7edae44d06f54a631714104d91b8f4a72abf1d964cccbdaaecde6d3ee67"
+      url "https://github.com/YassWorks/kubelint/releases/download/v0.40.0/kubelint-x86_64-apple-darwin.tar.gz"
+      sha256 "d755ad4913f5d81edd690011b192e5e18928de2f20ec55bec5dfa3c7d7ec8d57"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YassWorks/kubelint/releases/download/v0.39.0/kubelint-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c2fdf081a488f01529c31ddacc92da8143d74e082830d3cfa258f7ae5164b816"
+      url "https://github.com/YassWorks/kubelint/releases/download/v0.40.0/kubelint-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9fdb4bb687357f8c033b4bcc113b8660d384db8ffb25d69b6f1ae9fa253bc732"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YassWorks/kubelint/releases/download/v0.39.0/kubelint-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "cdf20f1d487d7c3f01086190e55292477ac0cc815cebfbcfdc452877d8384826"
+      url "https://github.com/YassWorks/kubelint/releases/download/v0.40.0/kubelint-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "876d844d7777a04d3017b36d5c58befccc41ce5ee643d2c4e9f67258cb8ac1dd"
     end
   end
   license "MIT"

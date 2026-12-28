@@ -1,31 +1,32 @@
 class Kubelint < Formula
   desc "A fast, friendly linter for Kubernetes manifests."
   homepage "https://github.com/YassWorks/kubelint"
-  version "0.43.0"
+  version "0.44.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YassWorks/kubelint/releases/download/v0.43.0/kubelint-aarch64-apple-darwin.tar.gz"
-      sha256 "8adf025e788b5ae16894b5365da230d3727a98c74db4be83827b896140abf40c"
+      url "https://github.com/YassWorks/kubelint/releases/download/v0.44.0/kubelint-aarch64-apple-darwin.tar.gz"
+      sha256 "3e176dd98a1a692783da6fc7b19a33e13e57b97a7b83cc33443729ade5ffcf47"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YassWorks/kubelint/releases/download/v0.43.0/kubelint-x86_64-apple-darwin.tar.gz"
-      sha256 "53ce61f14c876b779f5a2bd16d00afe8b8dadbaef887c2d605f48e24a06f0687"
+      url "https://github.com/YassWorks/kubelint/releases/download/v0.44.0/kubelint-x86_64-apple-darwin.tar.gz"
+      sha256 "d5ff5741695d752e6af69b8f25601656703b70c15fb65d8ea17f4d8841eca516"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YassWorks/kubelint/releases/download/v0.43.0/kubelint-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e3f3a575c24cb47acb3b5fe114558adda83cd72634be17ce2752fd19a40b930d"
+      url "https://github.com/YassWorks/kubelint/releases/download/v0.44.0/kubelint-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "fc52eb31dbb8e90b1d2ed71d0d1097004fec47cb54ae6254b4aa931fc5050a99"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YassWorks/kubelint/releases/download/v0.43.0/kubelint-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "15f3e52a5885eb0e762d4efbbfc0c641aa3395342e63977340a611b7627076cd"
+      url "https://github.com/YassWorks/kubelint/releases/download/v0.44.0/kubelint-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3c9011f517e777680cd35ec23ed86a89bbe598f0a304155e858861c533b5fa86"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":               {},
+    "aarch64-pc-windows-gnu":             {},
     "aarch64-unknown-linux-gnu":          {},
     "aarch64-unknown-linux-musl-dynamic": {},
     "aarch64-unknown-linux-musl-static":  {},
